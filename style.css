@@ -1,0 +1,152 @@
+/* ========== google Font Import ============ */
+ @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    /* box-sizing: border-box;
+    font-family: roboto, sans-serif; */
+    
+}
+
+
+body {
+    font-family: roboto, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 0; 
+    /* display: flex;  */
+    /* align-items: flex-start;  */
+    /* justify-content: center; */
+    max-height:100px;
+}
+     
+ 
+
+.container {
+    background-color: #fff;
+    /* border-radius: 8px; */
+    /* box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);  */
+    /* display: ; */
+    width: 100%;
+    /*
+     max-width: 700px; 
+    padding: 10px;  */
+    justify-content:space-evenly;
+}
+
+.header {
+    margin: 20px;
+} 
+
+
+.angle-left {
+    text-decoration: none;
+    color: #4845a1;
+    font-size: 25px;
+    font-weight: bold;
+    
+} 
+
+.form-tabs {
+    display: flex;
+    justify-content: space-evenly;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 20px;
+}
+
+.tab {
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #555;
+    border-bottom: 2px solid transparent;
+    
+}
+
+.tab.active {
+    color: #007bff;
+    border-bottom-color: #007bff;
+    
+}
+
+.form-tabs :hover{
+    background-color: #f5f1f1; 
+   
+}
+
+.firm-details-form {
+    margin: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.form-group {
+    flex: 2 2 calc(50% - 15px); 
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.form-group.full-width {
+    flex: 2 2 100%; 
+}
+
+.form-group label {
+    margin-bottom: 5px;
+    font-weight: ;
+    font-size: 12px;
+    color: #333;
+    position: absolute;
+    z-index: 2;
+    top:-8px;
+    left:10px;
+    padding: 0;
+}
+      
+
+
+.form-group input {
+   padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.form-group input::placeholder {
+    color: #aaa;
+}
+
+
+/* upload-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px; 
+    width: 200px; 
+    background-color: #f0f0f0; 
+    border-radius: 15px; 
+} */
+
+
+
+.submit-button {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 18px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.submit-button:hover {
+    background-color: #0056b3;
+}
+
+
+
+
