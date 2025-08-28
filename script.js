@@ -68,3 +68,18 @@ document.addEventListener('DOMContentLoaded', () => {
     */
   });
 });
+
+
+
+
+{/*
+git clone
+cd repo
+git checkout -b branch-ch-nav
+git commit -am "commit message"
+git push --set-upstream origin branch-ch-nav
+git push
+git add file.js 
+git commit -m "commit message"
+git push
+ */}
